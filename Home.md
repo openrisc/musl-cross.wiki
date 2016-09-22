@@ -23,3 +23,6 @@
  * Build
 
         ./build.sh
+
+# Customized build
+If you would like to change any properties, such as installation prefix, you can do so by editing `config.sh`.
