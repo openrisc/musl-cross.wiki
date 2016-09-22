@@ -1,4 +1,7 @@
-# Build musl for OpenRISC
+# Musl Cross
+The musl cross project is a set of scripts for downloading and building the musl libc library and toolchains.
+
+## Build musl for OpenRISC
 
  * Clone this repository:
 
@@ -8,7 +11,7 @@
 
         ./build.sh
 
-# Build a specific GCC version
+## Build a specific GCC version
 
  * List the available builds:
 
@@ -24,5 +27,5 @@
 
         ./build.sh
 
-# Customized build
+## Customized build
 If you would like to change any properties, such as installation prefix, you can do so by editing `config.sh`.
